@@ -1,0 +1,14 @@
+[package]
+org = "gayaldassanayake"
+name = "invoice_integration"
+version = "0.1.0"
+distribution = "2201.12.4"
+
+[build-options]
+observabilityIncluded = true
+
+[[dependency]]
+org="xlibb"
+name="pdfbox"
+version="1.0.0"
+repository="local"
